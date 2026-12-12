@@ -1,0 +1,10 @@
+/* Invert the whole page; hue-rotate keeps colors roughly the same */
+html.force-dark {
+  filter: invert(1) hue-rotate(180deg) !important;
+  background: #fff !important;
+}
+
+/* Invert media a second time so it looks normal */
+html.force-dark :is(img, video, canvas, iframe[src*="youtube"]) {
+  filter: invert(1) hue-rotate(180deg) !important;
+}
